@@ -205,5 +205,10 @@ class MapViewModel: ObservableObject {
         checkInTimer?.invalidate()
         checkInTimer = nil
     }
+    
+    deinit {
+        // Clean up timer when view model is deallocated
+        stopElapsedTimeTimer()
+    }
 }
 
