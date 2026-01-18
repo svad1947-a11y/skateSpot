@@ -8,7 +8,7 @@
 import SwiftUI
 
 struct ContentView: View {
-//    @EnvironmentObject var authService: AuthService
+    @EnvironmentObject var authService: AuthService
     
     var body: some View {
         MapView(authService: authService)
@@ -19,6 +19,6 @@ struct ContentView: View {
 struct ContentView_Previews: PreviewProvider {
     static var previews: some View {
         ContentView()
-            .environmentObject(authService())
+            .environmentObject(AuthService())
     }
 }
