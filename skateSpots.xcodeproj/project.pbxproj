@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		7C8C4DF82F1D4F600094F959 /* CheckInRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC79B9B2F1B927E004D4A6C /* CheckInRepository.swift */; };
 		7CAD1F682F1D2B1800108AB7 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 7CAD1F672F1D2B1800108AB7 /* FirebaseAuth */; };
 		7CAD1F6A2F1D2B1800108AB7 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = 7CAD1F692F1D2B1800108AB7 /* FirebaseCrashlytics */; };
 		7CAD1F6C2F1D2B1800108AB7 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 7CAD1F6B2F1D2B1800108AB7 /* FirebaseDatabase */; };
@@ -14,18 +15,17 @@
 		7CAD1F712F1D35FD00108AB7 /* GoogleMaps in Frameworks */ = {isa = PBXBuildFile; productRef = 7CAD1F702F1D35FD00108AB7 /* GoogleMaps */; };
 		7CC79B622F1B927C004D4A6C /* skateSpotsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC79B612F1B927C004D4A6C /* skateSpotsApp.swift */; };
 		7CC79B642F1B927C004D4A6C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC79B632F1B927C004D4A6C /* ContentView.swift */; };
+		7CC79B662F1B927D004D4A6C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7CC79B652F1B927D004D4A6C /* Assets.xcassets */; };
+		7CC79B6A2F1B927D004D4A6C /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7CC79B692F1B927D004D4A6C /* Preview Assets.xcassets */; };
+		7CC79B742F1B927D004D4A6C /* skateSpotsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC79B732F1B927D004D4A6C /* skateSpotsTests.swift */; };
+		7CC79B7E2F1B927E004D4A6C /* skateSpotsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC79B7D2F1B927E004D4A6C /* skateSpotsUITests.swift */; };
+		7CC79B802F1B927E004D4A6C /* skateSpotsUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC79B7F2F1B927E004D4A6C /* skateSpotsUITestsLaunchTests.swift */; };
 		7CC79B8C2F1B927E004D4A6C /* MapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC79B8D2F1B927E004D4A6C /* MapView.swift */; };
 		7CC79B8E2F1B927E004D4A6C /* MapViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC79B8F2F1B927E004D4A6C /* MapViewModel.swift */; };
 		7CC79B922F1B927E004D4A6C /* Spot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC79B932F1B927E004D4A6C /* Spot.swift */; };
 		7CC79B942F1B927E004D4A6C /* CheckIn.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC79B952F1B927E004D4A6C /* CheckIn.swift */; };
 		7CC79B962F1B927E004D4A6C /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC79B972F1B927E004D4A6C /* AuthService.swift */; };
 		7CC79B982F1B927E004D4A6C /* SpotRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC79B992F1B927E004D4A6C /* SpotRepository.swift */; };
-		7CC79B9A2F1B927E004D4A6C /* CheckInRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC79B9B2F1B927E004D4A6C /* CheckInRepository.swift */; };
-		7CC79B662F1B927D004D4A6C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7CC79B652F1B927D004D4A6C /* Assets.xcassets */; };
-		7CC79B6A2F1B927D004D4A6C /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7CC79B692F1B927D004D4A6C /* Preview Assets.xcassets */; };
-		7CC79B742F1B927D004D4A6C /* skateSpotsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC79B732F1B927D004D4A6C /* skateSpotsTests.swift */; };
-		7CC79B7E2F1B927E004D4A6C /* skateSpotsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC79B7D2F1B927E004D4A6C /* skateSpotsUITests.swift */; };
-		7CC79B802F1B927E004D4A6C /* skateSpotsUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC79B7F2F1B927E004D4A6C /* skateSpotsUITestsLaunchTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -49,13 +49,6 @@
 		7CC79B5E2F1B927C004D4A6C /* skateSpots.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = skateSpots.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7CC79B612F1B927C004D4A6C /* skateSpotsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = skateSpotsApp.swift; sourceTree = "<group>"; };
 		7CC79B632F1B927C004D4A6C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		7CC79B8D2F1B927E004D4A6C /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
-		7CC79B8F2F1B927E004D4A6C /* MapViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapViewModel.swift; sourceTree = "<group>"; };
-		7CC79B932F1B927E004D4A6C /* Spot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Spot.swift; sourceTree = "<group>"; };
-		7CC79B952F1B927E004D4A6C /* CheckIn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckIn.swift; sourceTree = "<group>"; };
-		7CC79B972F1B927E004D4A6C /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
-		7CC79B992F1B927E004D4A6C /* SpotRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotRepository.swift; sourceTree = "<group>"; };
-		7CC79B9B2F1B927E004D4A6C /* CheckInRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckInRepository.swift; sourceTree = "<group>"; };
 		7CC79B652F1B927D004D4A6C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		7CC79B672F1B927D004D4A6C /* skateSpots.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = skateSpots.entitlements; sourceTree = "<group>"; };
 		7CC79B692F1B927D004D4A6C /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
@@ -64,6 +57,13 @@
 		7CC79B792F1B927E004D4A6C /* skateSpotsUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = skateSpotsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		7CC79B7D2F1B927E004D4A6C /* skateSpotsUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = skateSpotsUITests.swift; sourceTree = "<group>"; };
 		7CC79B7F2F1B927E004D4A6C /* skateSpotsUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = skateSpotsUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		7CC79B8D2F1B927E004D4A6C /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
+		7CC79B8F2F1B927E004D4A6C /* MapViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapViewModel.swift; sourceTree = "<group>"; };
+		7CC79B932F1B927E004D4A6C /* Spot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Spot.swift; sourceTree = "<group>"; };
+		7CC79B952F1B927E004D4A6C /* CheckIn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckIn.swift; sourceTree = "<group>"; };
+		7CC79B972F1B927E004D4A6C /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		7CC79B992F1B927E004D4A6C /* SpotRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotRepository.swift; sourceTree = "<group>"; };
+		7CC79B9B2F1B927E004D4A6C /* CheckInRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckInRepository.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -133,6 +133,47 @@
 			path = skateSpots;
 			sourceTree = "<group>";
 		};
+		7CC79B682F1B927D004D4A6C /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				7CC79B692F1B927D004D4A6C /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		7CC79B722F1B927D004D4A6C /* skateSpotsTests */ = {
+			isa = PBXGroup;
+			children = (
+				7CC79B732F1B927D004D4A6C /* skateSpotsTests.swift */,
+			);
+			path = skateSpotsTests;
+			sourceTree = "<group>";
+		};
+		7CC79B7C2F1B927E004D4A6C /* skateSpotsUITests */ = {
+			isa = PBXGroup;
+			children = (
+				7CC79B7D2F1B927E004D4A6C /* skateSpotsUITests.swift */,
+				7CC79B7F2F1B927E004D4A6C /* skateSpotsUITestsLaunchTests.swift */,
+			);
+			path = skateSpotsUITests;
+			sourceTree = "<group>";
+		};
+		7CC79B902F1B927E004D4A6C /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7CC79B8D2F1B927E004D4A6C /* MapView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7CC79B912F1B927E004D4A6C /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				7CC79B8F2F1B927E004D4A6C /* MapViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
 		7CC79B9C2F1B927E004D4A6C /* Models */ = {
 			isa = PBXGroup;
 			children = (
@@ -157,47 +198,6 @@
 				7CC79B9B2F1B927E004D4A6C /* CheckInRepository.swift */,
 			);
 			path = Repositories;
-			sourceTree = "<group>";
-		};
-		7CC79B902F1B927E004D4A6C /* Views */ = {
-			isa = PBXGroup;
-			children = (
-				7CC79B8D2F1B927E004D4A6C /* MapView.swift */,
-			);
-			path = Views;
-			sourceTree = "<group>";
-		};
-		7CC79B912F1B927E004D4A6C /* ViewModels */ = {
-			isa = PBXGroup;
-			children = (
-				7CC79B8F2F1B927E004D4A6C /* MapViewModel.swift */,
-			);
-			path = ViewModels;
-			sourceTree = "<group>";
-		};
-		7CC79B682F1B927D004D4A6C /* Preview Content */ = {
-			isa = PBXGroup;
-			children = (
-				7CC79B692F1B927D004D4A6C /* Preview Assets.xcassets */,
-			);
-			path = "Preview Content";
-			sourceTree = "<group>";
-		};
-		7CC79B722F1B927D004D4A6C /* skateSpotsTests */ = {
-			isa = PBXGroup;
-			children = (
-				7CC79B732F1B927D004D4A6C /* skateSpotsTests.swift */,
-			);
-			path = skateSpotsTests;
-			sourceTree = "<group>";
-		};
-		7CC79B7C2F1B927E004D4A6C /* skateSpotsUITests */ = {
-			isa = PBXGroup;
-			children = (
-				7CC79B7D2F1B927E004D4A6C /* skateSpotsUITests.swift */,
-				7CC79B7F2F1B927E004D4A6C /* skateSpotsUITestsLaunchTests.swift */,
-			);
-			path = skateSpotsUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -342,6 +342,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7C8C4DF82F1D4F600094F959 /* CheckInRepository.swift in Sources */,
 				7CC79B642F1B927C004D4A6C /* ContentView.swift in Sources */,
 				7CC79B622F1B927C004D4A6C /* skateSpotsApp.swift in Sources */,
 				7CC79B8C2F1B927E004D4A6C /* MapView.swift in Sources */,
@@ -350,7 +351,6 @@
 				7CC79B942F1B927E004D4A6C /* CheckIn.swift in Sources */,
 				7CC79B962F1B927E004D4A6C /* AuthService.swift in Sources */,
 				7CC79B982F1B927E004D4A6C /* SpotRepository.swift in Sources */,
-				7CC79B9A2F1B927E004D4A6C /* CheckInRepository.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

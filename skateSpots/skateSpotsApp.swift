@@ -9,6 +9,16 @@ import SwiftUI
 import FirebaseCore
 import GoogleMaps
 
+
+final class CheckInCleanupService {
+    func start() {}
+}
+
+final class NotificationService {
+    static let shared = NotificationService()
+    func requestAuthorization() {}
+}
+
 @main
 struct skateSpotsApp: App {
     @StateObject private var authService = AuthService()
