@@ -46,9 +46,7 @@ struct Spot: Identifiable, Codable {
         currentCount = try container.decode(Int.self, forKey: .currentCount)
         
         // Handle Firestore Timestamp conversion
-        if let timestamp = try? container.decode(Timestamp.self, forKey: .lastUpdated) {
-            lastUpdated = timestamp.dateValue()
-        } else if let date = try? container.decode(Date.self, forKey: .lastUpdated) {
+        if let date = try? container.decode(Date.self, forKey: .lastUpdated) {
             lastUpdated = date
         } else {
             lastUpdated = Date()
